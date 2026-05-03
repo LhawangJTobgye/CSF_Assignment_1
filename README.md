@@ -10,15 +10,15 @@ To design and implement a menu-driven application using Python that demonstrates
 
 
 # Features #
-- ➕ Add Student Record  
-- 📋 Display All Records  
-- 🔍 Search Student by ID  
-- ✏️ Edit Student Record  
-- 🗑️ Delete Student Record  
-- 📊 Show Statistics (Highest, Lowest, Average Marks)  
-- 💾 Save Records to File  
-- 📂 Load Records from File  
-- 🏆 Automatic Grade Calculation  
+Add Student Record  
+Display All Records  
+Search Student by ID  
+Edit Student Record  
+Delete Student Record  
+Show Statistics (Highest, Lowest, Average Marks)  
+Save Records to File  
+Load Records from File  
+Automatic Grade Calculation  
 
 
 # Concepts Used #
