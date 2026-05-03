@@ -1,4 +1,3 @@
 ID:02250326|Name:Lhawang Jigme Tobgye|Age:18|Marks:97.0
 ID:02250345|Name:Bidhas Mongar|Age:19|Marks:98.0
 ID:02250190|Name:Tshering Dorji|Age:20|Marks:99.0
-ID:02250176|Name:Pema Dorji|Age:21|Marks:84.0
